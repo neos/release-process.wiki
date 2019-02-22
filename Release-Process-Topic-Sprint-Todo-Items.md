@@ -9,7 +9,9 @@ Close Project board, Send Newsletter, Update Wikipedia
 ### Announcements
 
 - [ ] Create docs for announcements
+
   - List of platforms that the release announcement needs to be published at.
+
 - [ ] Create/Define boilerplate Text for announcement
 
 
@@ -96,7 +98,7 @@ Close Project board, Send Newsletter, Update Wikipedia
 
 ### General
 
-- [  ] Document / Visualize Release Process based on Event Storming Session
+- [ ] Document / Visualize Release Process based on Event Storming Session
   - Document Major/Minor Release
   - Document Patch Release
 - [ ] Define / Describe Release Manager Role
