@@ -104,6 +104,8 @@ Close Project board, Send Newsletter, Update Wikipedia
 - [ ] Define / Describe Release Manager Role
 - [ ] Define / Describe PR Role
 - [ ] Define / Describe Upmerger Role
+- [ ] Create release tooling repository
+- [ ] Move scripts / resources from BuildEssentials and Dev Distributions to release tooling repository
 
 ### On Next Release
 
