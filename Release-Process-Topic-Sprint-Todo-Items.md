@@ -2,57 +2,57 @@
 
 ### Finalization
 
-- [ ] Create docs for finalization stage
+- [ ] Create docs for finalization stage [#23](https://github.com/neos/release-process/issues/23)
 
 Close Project board, Send Newsletter, Update Wikipedia
 
 ### Announcements
 
-- [ ] Create docs for announcements
+- [ ] Create docs for announcements [#24](https://github.com/neos/release-process/issues/24)
 
   - List of platforms that the release announcement needs to be published at.
 
-- [ ] Create/Define boilerplate Text for announcement
+- [ ] Create/Define boilerplate Text for announcement [#25](https://github.com/neos/release-process/issues/25)
 
 
 ### Neos.io housekeeping
 
-- [ ] Create docs for Neos.io housekeeping
+- [ ] Create docs for Neos.io housekeeping [#26](https://github.com/neos/release-process/issues/26)
   - What information needs to updated on Neos.io?
   - Where to find?
 
 ### Externals
 
-- [ ] Create list/criteria for relevant organizations that need to be notified about the new release
-- [ ] Create recommondation for organization regarding maintenance status level (love, friendship, acquaintance, etc.)
-- [ ] Create list of Flowpack packages that should be moved to the Neos namespace
+- [ ] Create list/criteria for relevant organizations that need to be notified about the new release [#27](https://github.com/neos/release-process/issues/27)
+- [ ] Create recommondation for organization regarding maintenance status level (love, friendship, acquaintance, etc.) [#28](https://github.com/neos/release-process/issues/28)
+- [ ] Create list of Flowpack packages that should be moved to the Neos namespace [#29](https://github.com/neos/release-process/issues/29)
 
 ### Smoke Testing
 
-- [ ] Create list of (Neos|Flowpack).* packages (a.k.a. "important packages") that need to be tested with the new release
+- [ ] Create list of (Neos|Flowpack).* packages (a.k.a. "important packages") that need to be tested with the new release [#30](https://github.com/neos/release-process/issues/30)
   - Define criteria / maintenance status level (love, friendship, acquaintance, etc.)
 - [ ] Create automated tests
-  - [ ] Create test for "Released version can be installed"
-  - [ ] Create test for "Important packages can be installed"
-  - [ ] Create test for "Changelog is visible on neos.readthedocs.io"
-  - [ ] Create test for "Release build is green"
-  - [ ] Create test for "Documentation is visible on neos.readthedocs.io"
-  - [ ] Create test for "Split jobs are done"
-- [ ] Document what to do, if any of the tests fail
+  - [ ] Create test for "Released version can be installed" [#31](https://github.com/neos/release-process/issues/31)
+  - [ ] Create test for "Important packages can be installed" [#32](https://github.com/neos/release-process/issues/32)
+  - [ ] Create test for "Changelog is visible on neos.readthedocs.io" [#33](https://github.com/neos/release-process/issues/33)
+  - [ ] Create test for "Release build is green" [#34](https://github.com/neos/release-process/issues/34)
+  - [ ] Create test for "Documentation is visible on neos.readthedocs.io" [#35](https://github.com/neos/release-process/issues/35)
+  - [ ] Create test for "Split jobs are done" [#36](https://github.com/neos/release-process/issues/36)
+- [ ] Document what to do, if any of the tests fail [#37](https://github.com/neos/release-process/issues/37)
 
 ### Release
 
-- [ ] Document how/when to trigger Flow release
-- [ ] Document how to trigger Neos release
+- [ ] Document how/when to trigger Flow release [#38](https://github.com/neos/release-process/issues/38)
+- [ ] Document how to trigger Neos release [#39](https://github.com/neos/release-process/issues/39)
 
 ### Documentation
 
-- [ ] Document what documents need to be created and how to create them
+- [ ] Document what documents need to be created and how to create them [#40](https://github.com/neos/release-process/issues/40)
   - Release Notes
   - Upgrade Instructions
   - Blog Post
   - Newsletter
-- [ ] Create/Define boilerplate texts Release Notes and Upgrade Instructions
+- [ ] Create/Define boilerplate texts Release Notes and Upgrade Instructions [#41](https://github.com/neos/release-process/issues/41)
 
 ### Stabilization
 
