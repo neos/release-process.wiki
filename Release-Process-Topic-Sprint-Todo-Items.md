@@ -4,7 +4,7 @@
 
 - [ ] Create docs for finalization stage [#23](https://github.com/neos/release-process/issues/23)
 
-Close Project board, Send Newsletter, Update Wikipedia
+  - Close Project board, Send Newsletter, Update Wikipedia
 
 ### Announcements
 
