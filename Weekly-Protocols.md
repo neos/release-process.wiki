@@ -1,3 +1,18 @@
+# 2019-03-08
+
+Attendees: Karsten, Martin, Wilhelm
+
+Status:
+
+- Jenkins pipleline support is set up now on our Jenkins
+- the "new UI" for Jenkins, called Blue Ocean is set up as well
+- slower progress than planned due to workload and illness
+
+Plan:
+
+- Implement pipeline as "dummy" with manual checks
+- Work on documentation tasks
+
 # 2019-03-01
 
 Attendees: Karsten, Martin, Wilhelm
