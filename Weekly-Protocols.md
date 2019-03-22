@@ -1,3 +1,7 @@
+# 2019-03-15
+
+Meeting skipped, no news to report.
+
 # 2019-03-08
 
 Attendees: Karsten, Martin, Wilhelm
