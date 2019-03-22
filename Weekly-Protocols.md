@@ -1,3 +1,12 @@
+# 2019-03-22
+
+Meeting skipped.
+
+Status:
+
+- process outline is implemented using stages and manual input steps
+- some open questions on pipeline syntax have been answered by now
+
 # 2019-03-15
 
 Meeting skipped, no news to report.
